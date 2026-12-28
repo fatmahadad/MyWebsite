@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | PlASHOE</title>
+    <link rel="stylesheet" href="../style/stlye.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    
+    <!-- Nav bar -->
+
+    <nav>
+        <div class="container">
+            <div class="left">
+                <a href="../index.html">
+                    <h1 class="logo">PlASHOE</h1>
+                </a>
+                <ul class="links">
+                    <li>
+                        <a href="./men.html">MEN</a>
+                    </li>
+                    <li>
+                        <a href="./women.html">WOMEN</a>
+                    </li>
+                    <li>
+                        <a href="./collection.html">COLLECTION</a>
+                    </li>
+                    <li>
+                        <a href="./lookbook.html">LOOKBOOK</a>
+                    </li>
+                    <li>
+                        <a href="./sale.html">SALE</a>
+                    </li>
+                </ul>
+            </div>
+            <ul class="right">
+                <li>
+                    <a href="./story.html">OUR STORY</a>
+                </li>
+                <li>
+                    <a href="./contact.html">CONTACT</a>
+                </li>
+                <li class="cartIcon">
+                    <div class="icon">
+                        <span class="numberOfProduct">5</span>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                </li>
+                <li>
+                    <span class="icon"><i class="fa-solid fa-user"></i></span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="cartPageWrap">
+        <div class="container1">
+            <h1 class="title">Your Cart</h1>
+            <div class="cartPage" data-cart-page></div>
+            <p class="cartEmpty" data-cart-empty style="display:none">Your cart is empty. <a href="./collection.html">Browse the collection</a>.</p>
+            <div class="cartSummary" data-cart-summary>
+                <div class="sumRow"><span>Items in cart</span><span data-cart-count>0</span></div>
+                <div class="sumRow total"><span>Subtotal</span><span data-cart-subtotal>$0.00</span></div>
+                <p class="cartNote">Shipping and taxes are calculated at checkout.</p>
+                <a class="mainButton" href="./checkout.html">Proceed to checkout</a>
+                <a class="linkBtn" href="./collection.html">Continue shopping</a>
+            </div>
+        </div>
+    </div>
+
+<div class="logsFooter">
+        <div class="container2">
+            <p>
+                <i class="fas fa-lock"></i>
+                Secure Payment
+            </p>
+            <p>
+                <i class="fas fa-truck"></i>
+                Secure Payment
+            </p>
+            <p>
+                <i class="fas fa-sync-alt"></i>
+                Secure Payment
+            </p>
+        </div>
+    </div>
+
+    <div class="container2">
+        <hr>
+    </div>
+
+    <div class="footer">
+        <div class="container1">
+            <div class="col1">
+                <h1>PLASHOE</h1>
+                <p>Praesent eget tortor sit risus <br> egestas nulla pharetra ornare <br> quis bibendum est bibendum <br> sapien proin nascetur</p>
+                <div class="icons">
+                    <div class="links">
+                        <span class="socLink"><i class="fa-brands fa-facebook"></i></span>
+                        <span class="socLink"><i class="fa-brands fa-github"></i></span>
+                        <span class="socLink"><i class="fa-brands fa-linkedin"></i></span>
+                    </div>
+                </div>
+            </div>
+            <div class="col2">
+                <h1>SHOP</h1>
+                <p>Shop Men</p>
+                <p>Shop Women</p>
+                <p>LookBook</p>
+                <p>Gift Card</p>
+                <p>Sale</p>
+            </div>
+            <div class="col3">
+                <h1>About</h1>
+                <p>Our Story</p>
+                <p>Our Materials</p>
+                <p>Our Value</p>
+                <p>Sustainability</p>
+                <p>Manufacture</p>
+            </div>
+            <div class="col2">
+                <h1>Need Help?</h1>
+                <p>FAQs</p>
+                <p>Shipping & Returns</p>
+                <p>Shoe Care</p>
+                <p>Size Chart</p>
+                <p>Contact Us</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="dev">
+        <div class="container1">
+            <p>© 2024 Recycled Shoe Store. Powered by Recycled Shoe Store.</p>
+            <div class="img">
+                <img src="../images/img/payment-icons.png" alt="">
+            </div>
+        </div>
+    </div>
+
+        <div class="cart close">
+        <div class="title">
+            <p>Shopping Cart</p>
+            <p class="delete">x</p>
+        </div>
+        <div class="cartItems"></div>
+        <div class="cartFoot">
+            <div class="row"><span>Subtotal</span><span class="cartSubtotal">$0.00</span></div>
+            <p class="cartNote">Shipping and taxes are calculated at checkout.</p>
+            <a class="mainButton cartCheckout" href="checkout.html">CHECKOUT</a>
+            <a class="linkBtn" href="cart.html">View full cart</a>
+        </div>
+    </div>
+    <div class="shodow"></div>
+
+    <script src="../script/products.js"></script>
+    <script src="../script/main.js"></script>
+
+
+</body>
+</html>
